@@ -1,4 +1,3 @@
-from SoccerAPI.soccerapi.soccerapi import SoccerAPI
 from multi_match_analysis import * 
 
 def ball_wins(api, matches, team):

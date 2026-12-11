@@ -1,4 +1,3 @@
-from SoccerAPI.soccerapi.soccerapi import SoccerAPI
 from FootballMatchAnalysis.analysis.sequence import *
 from multi_match_analysis import * 
 
