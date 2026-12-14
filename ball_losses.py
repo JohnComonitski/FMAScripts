@@ -45,7 +45,7 @@ def ball_losses(api, matches, team):
             if end_event is None:
                 continue
             
-            how_it_ended = f"{end_event["Type"]}/{end_event["Subtype"]}"
+            how_it_ended = f"{end_event['Type']}/{end_event['Subtype']}"
             zone = f"Zone {what_zone((end_event["Start X"], end_event["Start Y"]))}"
 
             ball_loss = False
