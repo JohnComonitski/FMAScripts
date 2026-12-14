@@ -70,7 +70,7 @@ def final_third_tendencies(api, matches, team):
                 tendencies[data_col][player_id]["Actions in the Final Third"]["Ball Out"] = tendencies[data_col][player_id]["Actions in the Final Third"]["Ball Out"] + 1
             elif "SHOT" in how_it_ended:
                 tendencies[data_col][player_id]["Actions in the Final Third"]["Shot"] = tendencies[data_col][player_id]["Actions in the Final Third"]["Shot"] + 1
-                zone = f"Zone {what_zone((end_event["Start X"], end_event["Start Y"]))}"
+                zone = f"Zone {what_zone((end_event['Start X'], end_event['Start Y']))}"
                 if zone not in tendencies[data_col][player_id]["Shots by Zone"]:
                     tendencies[data_col][player_id]["Shots by Zone"][zone] = 0
                 tendencies[data_col][player_id]["Shots by Zone"][zone] = tendencies[data_col][player_id]["Shots by Zone"][zone] + 1
