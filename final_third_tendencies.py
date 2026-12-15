@@ -113,7 +113,7 @@ def final_third_tendencies(api, matches, team):
                         "name" : assister.name()
                     }
 
-            if passing_partner_id is not None:
+            if passing_partner is not None:
                 if passing_partner_id not in tendencies[data_col][player_id]["Passing Partners"]:
                     tendencies[data_col][player_id]["Passing Partners"][passing_partner_id] = 0
                 tendencies[data_col][player_id]["Passing Partners"][passing_partner_id] = tendencies[data_col][player_id]["Passing Partners"][passing_partner_id] + 1
