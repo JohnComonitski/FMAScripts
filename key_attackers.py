@@ -23,7 +23,7 @@ def key_attackers(api, matches, team):
         attacker_stats = attackers[attacker]
         id = attacker_stats["player"].name
         player = api.db.get("players", id)
-        res["players"][str(id)] = { "id" : id, "fapi_id" : player.fapi_id }
+        res["players"][str(id)] = { "id" : id, "fapi_id" : player.fapi_id, "name" : player.name() }
         for stat in stat_names:
             res["players"][str(id)][stat] = player.statistic(stat).to_json()
 
