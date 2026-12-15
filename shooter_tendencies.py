@@ -64,8 +64,6 @@ def shooter_tendencies(api, matches, team):
                 shot_data["Shooters"][shooter_id]["One Touch Shots"] = shot_data["Shooters"][shooter_id]["One Touch Shots"] + 1
 
             if breakdown['Shot Type'] == "Distance Shot" or breakdown["Delivery Type"] == "Dribble":
-                if breakdown["Delivery Type"] == "Dribble":
-                    print("Poop")
                 shot_data["Shooters"][shooter_id]["Create Their Own Shots"] = shot_data["Shooters"][shooter_id]["Create Their Own Shots"] + 1
 
             if breakdown['Shot Type'] not in shot_data["Shooters"][shooter_id]["Shots By Type"]:
