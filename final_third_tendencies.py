@@ -136,7 +136,9 @@ def final_third_tendencies(api, matches, team):
     return {
         "data" : tendencies,
         "title" : "Final Third Tendencies",
+        "title_de": "Spielverhalten im letzten Drittel",
         "description" : "Once TEAM's key players receive in dangerous areas, what are they most likely to do on the ball?",
+        "description_de" : "Was machen die Schlüsselspieler von TEAM am häufigsten mit dem Ball, wenn sie ihn in gefährlichen Räumen erhalten?",
         "sort_order" : 4,
         "phase": "attack"
     }

@@ -59,7 +59,7 @@ def shooting_breakdown(api, matches, team):
         "title" : "How are goals scored?",
         "title_de" : "Wie Werden Tore Erzielt?",
         "description" : "A breakdown of the the shots taken by TEAM and how they score.",
-        "description_de" : "Eine Analyse der Torschüsse von TEAM und wie sie ihre Tore erzielt",
+        "description_de" : "Eine Analyse der Torschüsse von TEAM und wie sie ihre Tore erzielt.",
         "sort_order" : 2,
         "phase": "attack"
     }

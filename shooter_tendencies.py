@@ -81,7 +81,9 @@ def shooter_tendencies(api, matches, team):
     return {
         "data" : shot_data,
         "title" : "Shooting Tendencies",
+        "title_de" : "Abschlussverhalten",
         "description" : "A break down of TEAM's shots and insight into shooter tendencies.",
+        "description_de" : "Eine Analyse der Torschüsse von TEAM und der bevorzugten Abschlussarten der einzelnen Spieler.",
         "sort_order" : 5,
         "phase": "attack"
     }

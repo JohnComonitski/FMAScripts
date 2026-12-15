@@ -43,7 +43,9 @@ def box_entries(api, matches, team):
     return {
         "data" : entries,
         "title" : "Box Entries",
+        "title_de" : "Strafraumeintritte",
         "description" : "An analysis of how TEAM is entering their opposition's box.",
+        "description_de" : "Eine Analyse, wie TEAM in den gegnerischen Strafraum gelangt.", 
         "sort_order" : 3,
         "phase": "attack"
     }
