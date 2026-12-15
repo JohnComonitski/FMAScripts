@@ -57,6 +57,8 @@ def final_third_tendencies(api, matches, team):
             tendencies[data_col][player_id]["Total Final Third Possessions"] = tendencies[data_col][player_id]["Total Final Third Possessions"] + 1
             
             end_event = how_possession_ends(match, possession)
+            if end_event is None:
+                continue
             how_it_ended = f"{end_event['Type']}/{end_event['Subtype']}"
 
             passing_partner = None
