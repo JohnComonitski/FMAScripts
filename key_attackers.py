@@ -33,7 +33,9 @@ def key_attackers(api, matches, team):
     return {
         "data" : res,
         "title" : "Key Attackers",
+        "title_de" : "Wichtigste Angreifer",
         "description" : "Key players in the attack for TEAM.",
+        "description_de" : "Wichtige Spieler im Angriff für TEAM.",
         "sort_order" : 1,
         "phase": "attack"
     }
