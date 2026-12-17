@@ -48,6 +48,8 @@ def entering_middle_third(api, matches, team):
     return {
         "data" : entering_middle_third,
         "title" : "Initial Progressions of the ball",
+        "title_de" : "",
+        "description_de" : "",
         "description" : "During build up play or winning the ball in their defensive third, how is TEAM initially progressing the ball?",
         "sort_order" : 2,
         "phase": "attacking_transition"

@@ -87,7 +87,9 @@ def active_defenders(api, matches, team):
     return {
         "data" : active_defenders,
         "title" : "Defensive Contributors",
+        "title_de" : "",
         "description" : "Top players in TEAM by defensive contribution.",
+        "description_de" : "",
         "sort_order" : 1,
         "phase": "defense"
     }

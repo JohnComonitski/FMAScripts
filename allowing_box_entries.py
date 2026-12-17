@@ -48,7 +48,9 @@ def allowing_box_entries(api, matches, team):
     return {
         "data" : allowing_box_entries,
         "title" : "Allowing Entries into the Box",
+        "title_de" : "",
         "description" : "How is teams entering TEAM's box?",
+        "description_de" : "",
         "sort_order" : 5,
         "phase": "defense"
     }

@@ -49,7 +49,9 @@ def allowing_final_third_entries(api, matches, team):
     return {
         "data" : allowing_final_third_entries,
         "title" : "Allowing Final Third Entries",
+        "title_de" : "",
         "description" : "How is teams entering TEAM's final third?",
+        "description_de" : "",
         "sort_order" : 4,
         "phase": "defense"
     }
