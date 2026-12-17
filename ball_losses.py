@@ -75,7 +75,9 @@ def ball_losses(api, matches, team):
     return {
         "data" : ball_losses,
         "title" : "Ball Losses",
+        "title_de" : "",
         "description" : "How is TEAM losing the ball and who's most likely to lose possession?",
+        "description_de" : "",
         "sort_order" : 1,
         "phase": "defensive_transition"
     }
