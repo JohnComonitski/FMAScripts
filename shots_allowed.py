@@ -33,6 +33,7 @@ def shots_allowed(api, matches, team):
         "title" : "Shots Allowed",
         "title_de" : "",
         "description" : "What kind of shots is TEAM allowing?",
+        "description_de" : "",
         "sort_order" : 2,
         "phase": "defense"
     }
