@@ -50,9 +50,9 @@ def middle_third_losses(api, matches, team):
     return {
         "data" : middle_third_losses,
         "title" : "Losing the Ball in the Middle Third",
-        "title_de" : "",
+        "title_de" : "Ballverluste im mittleren Drittel",
         "description" : "TEAM has lost the ball in the middle third of the pitch, how is their opposition transitioning down the pitch?",
-        "description_de" : "",
+        "description_de" : "Wie schaltet der Gegner nach einem Ballverlust von TEAM im mittleren Drittel auf Angriff um?",
         "sort_order" : 3,
         "phase": "defensive_transition"
     }

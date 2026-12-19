@@ -50,9 +50,9 @@ def final_third_losses(api, matches, team):
     return {
         "data" : final_third_losses,
         "title" : "Losing the Ball in the Final Third",
-        "title_de" : "",
+        "title_de" : "Ballverluste im letzten Drittel",
         "description" : "TEAM has lost the ball in the final third, how is their opposition transitioning down the pitch?",
-        "description_de" : "",
+        "description_de" : "Wie schaltet der Gegner nach einem Ballverlust von TEAM im letzten Drittel auf Angriff um?",
         "sort_order" : 4,
         "phase": "defensive_transition"
     }

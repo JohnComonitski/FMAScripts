@@ -65,9 +65,9 @@ def ball_wins(api, matches, team):
     return {
         "data" : ball_wins,
         "title" : "Ball Winners",
-        "title_de" : "",
+        "title_de" : "Balleroberer",
         "description" : "Who on TEAM is most likely to win the ball, regain possesion and kick start attacks?",
-        "description_de" : "",
+        "description_de" : "Welche Spieler von TEAM erobern am häufigsten den Ball zurück und leiten Angriffe ein?",
         "sort_order" : 1,
         "phase": "attacking_transition"
     }

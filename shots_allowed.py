@@ -31,9 +31,9 @@ def shots_allowed(api, matches, team):
     return {
         "data" : shot_data,
         "title" : "Shots Allowed",
-        "title_de" : "",
+        "title_de" : "Zugelassene Schüsse",
         "description" : "What kind of shots is TEAM allowing?",
-        "description_de" : "",
+        "description_de" : "Welche Arten von Schüssen lässt TEAM zu?",
         "sort_order" : 2,
         "phase": "defense"
     }

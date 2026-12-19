@@ -110,9 +110,9 @@ def defensive_line(api, matches, team):
     return {
         "data" : defensive_line,
         "title" : "Average Defensive Line",
-        "title_de" : "",
+        "title_de" : "Durchschnittliche Höhe der Abwehrlinie",
         "description" : "A look into what kind of block is TEAM's defensive line settling into.",
-        "description_de" : "",
+        "description_de" : "Ein Blick darauf, auf welcher Höhe sich der Defensivblock von TEAM formiert.",
         "sort_order" : 3,
         "phase": "defense"
     }

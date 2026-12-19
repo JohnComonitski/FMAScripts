@@ -114,9 +114,9 @@ def gegenpressing_stats(api, matches, team):
     return {
         "data" : stats,
         "title" : "Gegenpressing",
-        "title_de" : "",
+        "title_de" : "Gegenpressing",
         "description" : "Once the ball is lost, how is TEAM reacting? Are they pressing?",
-        "description_de" : "",
+        "description_de" : "Wie reagiert TEAM nach einem Ballverlust? Geht die Mannschaft ins Gegenpressing?",
         "sort_order" : 2,
         "phase": "defensive_transition"
     }

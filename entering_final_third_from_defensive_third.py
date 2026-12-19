@@ -48,9 +48,9 @@ def entering_final_third_from_defensive_third(api, matches, team):
     return {
         "data" : entering_final_third_from_defensive_third,
         "title" : "Entering the Final Third from the Defensive Third",
-        "title_de" : "",
+        "title_de" : "Vom eigenen ins letzte Drittel",
         "description" : "Once possesion is regained in the defensive third of the pitch, how is TEAM progressing to the final third?",
-        "description_de" : "",
+        "description_de" : "Wie gelangt TEAM nach einem Ballgewinn im eigenen Drittel ins letzte Drittel?",
         "sort_order" : 3,
         "phase": "attacking_transition"
     }

@@ -49,9 +49,9 @@ def allowing_final_third_entries(api, matches, team):
     return {
         "data" : allowing_final_third_entries,
         "title" : "Allowing Final Third Entries",
-        "title_de" : "",
+        "title_de" : "Zugelassene Vorstöße ins eigene Drittel",
         "description" : "How is teams entering TEAM's final third?",
-        "description_de" : "",
+        "description_de" : "Wie gelangen gegnerische Mannschaften ins defensive Drittel von TEAM?",
         "sort_order" : 4,
         "phase": "defense"
     }
