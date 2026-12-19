@@ -46,7 +46,12 @@ def ball_losses(api, matches, team):
                 continue
             
             how_it_ended = f"{end_event['Type']}/{end_event['Subtype']}"
-            zone = f"Zone {how_it_ended}"
+
+            end_location = possession_ending_location(match, possession)
+            if end_location is None:
+                continue
+
+            zone = f"Zone {what_zone(end_location)}"
 
             ball_loss = False
             ball_losses[data_col][player_id]["Possessions"] = ball_losses[data_col][player_id]["Possessions"] + 1
