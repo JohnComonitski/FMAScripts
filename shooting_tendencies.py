@@ -1,6 +1,6 @@
 from multi_match_analysis import * 
 
-def shooter_tendencies(api, matches, team):
+def shooting_tendencies(api, matches, team):
     shot_data = {
         "Players" : {},
         "Shooters" : {}
